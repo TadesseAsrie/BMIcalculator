@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: aliceblue;
+}
+
+main {
+  border: none;
+  text-align: center;
+  height: 450px;
+  width: 500px;
+  border-radius: 8px;
+  box-shadow: 1px 5px 15px rgb(38, 56, 216);
+  padding: 20px 25px;
+  background-color: rgb(151, 199, 241);
+  margin: 0 auto;
+}
+.heightInput,
+.weightInput {
+  background-color: rgb(151, 199, 241);
+}
+h1 {
+  font-size: 2em;
+  background: none;
+  color: white;
+  margin-bottom: 10px;
+}
+input {
+  margin: auto;
+  width: 50%;
+  background: none;
+  margin-bottom: 15px;
+  border: 2px solid rgb(92, 107, 240);
+  padding: 7px 8px;
+  background-color: whitesmoke;
+  border-radius: 8px;
+  cursor: pointer;
+  height: 45px;
+}
+button {
+  height: 45px;
+  width: 25%;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  background-color: whitesmoke;
+}
+button:hover {
+  background-color: rgb(231, 168, 51);
+  color: white;
+}
+#r1 {
+  margin-bottom: 10px;
+  /* height: 35px;
+  width: 50%; */
+  background: none;
+  border: none;
+  border-radius: 8px;
+
+  font-size: larger;
+}
+#r2 {
+  margin-bottom: 10px;
+  /* height: 35px;
+  width: 50%; */
+  background: none;
+
+  border-radius: 8px;
+  font-size: larger;
+  display: none;
+}
